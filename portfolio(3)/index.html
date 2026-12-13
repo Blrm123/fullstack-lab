@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <h1>Balaram G</h1>
+        <p>Engineering student</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <img src="photo.jpg" width="150">
+        <h2>About me</h2>
+        <p> Im an enthusiastic student passionate about machine learning and web development</p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li>B.tech - computer science</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Machine learning</li>
+            <li>HTML</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>student admission form</li>
+            <li>expense management system</li>
+            <li>portfolio</li>
+        </ul>
+    </section>
+
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <input type="text" id="name" placeholder="Name">
+        <input type="email" id="email" placeholder="Email">
+        <textarea id="message" placeholder="Enter ur message"></textarea>
+
+        <button onclick="saveMessage()">submit</button>
+
+        <p id="status"></p>
+    </section>
+
+
+    <section>
+        <h2>Visitor message</h2>
+        <table id="table">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Message</th>
+            </tr>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

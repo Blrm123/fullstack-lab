@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Admission form</title>
+</head>
+<body>
+    <form id="admissionForm">
+        <label>Name:</label>
+        <input type="text" id="fullName">
+        <p id="nameError"></p>
+
+        <leabel>Email:</leabel>
+        <input type="email" id="Email">
+        <p id="emailError"></p>
+
+        <lebel>course:</lebel>
+        <select id="course">
+            <option value="">select Course</option>
+            <option>CSE</option>
+            <option>DS</option>
+        </select>
+        <p id="courseError"></p>
+
+        <input type="checkbox" id="terms">
+        <label>Accept the terms and conditions</label>
+        <p id="termsError"></p>
+
+
+        <button type="submit">Submit</button>
+
+    </form>
+    <p id="success"></p>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
